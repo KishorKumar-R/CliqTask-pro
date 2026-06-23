@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "design-tokens.css";
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[var(--flux-bg-page)] text-[var(--flux-text-primary)] font-sans;
+    font-family: var(--flux-font-sans);
+  }
+}
+
+@layer components {
+  .flux-card {
+    @apply bg-[var(--flux-bg-surface)] border border-[var(--flux-border-primary)] rounded-[var(--flux-radius-xl)] shadow-[var(--flux-shadow-md)];
+  }
+  
+  .flux-input {
+    @apply bg-[var(--flux-bg-page)] border border-[var(--flux-border-primary)] rounded-[var(--flux-radius-md)] p-2.5 text-[var(--flux-text-primary)] focus:border-[var(--flux-border-focus)] outline-none transition-all;
+  }
+  
+  .flux-button-primary {
+    @apply bg-[var(--flux-brand-primary)] text-white font-semibold py-2.5 px-4 rounded-[var(--flux-radius-md)] hover:bg-[var(--flux-brand-primary-hover)] transition-colors shadow-[var(--flux-shadow-glow-brand)];
+  }
+}

@@ -1,0 +1,169 @@
+/**
+ * Flux Design System - Core Design Tokens
+ * 
+ * These tokens represent the visual foundation of the Flux social media platform.
+ * They are defined as CSS Custom Properties (variables) for cross-framework compatibility
+ * (works seamlessly with pure CSS, Tailwind, or Styled Components).
+ * 
+ * Theme: Premium Dark-First with Light Mode overrides.
+ */
+
+:root {
+  /* ==========================================================================
+     1. Color Palette (Dark Theme - Default)
+     ========================================================================== */
+  
+  /* Brand Colors (Flux Identity) */
+  --flux-brand-primary: #6366f1;         /* Indigo 500 - Electric, modern, active */
+  --flux-brand-primary-hover: #4f46e5;   /* Indigo 600 */
+  --flux-brand-primary-rgb: 99, 102, 241;
+  
+  --flux-brand-secondary: #06b6d4;       /* Cyan 500 - Vibrant, fresh, futuristic */
+  --flux-brand-secondary-hover: #0891b2; /* Cyan 600 */
+  --flux-brand-secondary-rgb: 6, 182, 212;
+
+  /* Like/Affirmation Button (Teal-Green) */
+  --flux-like: #10b981;                  /* Emerald 500 - High energy positive feedback */
+  --flux-like-hover: #059669;            /* Emerald 600 */
+  --flux-like-bg: rgba(16, 185, 129, 0.1);
+  --flux-like-border: rgba(16, 185, 129, 0.2);
+  --flux-like-rgb: 16, 185, 129;
+
+  /* Dislike/Balanced Feedback Button (Warm Terracotta / Coral-Rose) */
+  --flux-dislike: #f43f5e;               /* Rose 500 - Constructive, elegant, not aggressive */
+  --flux-dislike-hover: #e11d48;         /* Rose 600 */
+  --flux-dislike-bg: rgba(244, 63, 94, 0.1);
+  --flux-dislike-border: rgba(244, 63, 94, 0.2);
+  --flux-dislike-rgb: 244, 63, 94;
+
+  /* Layout Backgrounds & Surfaces */
+  --flux-bg-page: #0b0f19;               /* Luxury Deep Dark Slate */
+  --flux-bg-surface: #141b2d;            /* Rich Medium Slate (Cards, Feed Items) */
+  --flux-bg-surface-secondary: #1e263c;  /* Lighter Accent Slate (Inputs, Hover states) */
+  --flux-bg-surface-tertiary: #27314f;   /* High-Contrast Surface */
+  
+  /* Borders & Dividers */
+  --flux-border-primary: #1e293b;        /* Slate 800 - Subtle dividing lines */
+  --flux-border-secondary: #334155;      /* Slate 700 - Defined structural borders */
+  --flux-border-focus: #6366f1;          /* Brand focus ring */
+
+  /* Typography & Text Colors */
+  --flux-text-primary: #f9fafb;          /* Pure white / high emphasis */
+  --flux-text-secondary: #9ca3af;        /* Slate-gray / medium emphasis */
+  --flux-text-muted: #6b7280;            /* Muted gray / placeholder, helper text, timestamps */
+  --flux-text-on-brand: #ffffff;         /* High contrast text on brand backgrounds */
+
+  /* Feedback States */
+  --flux-success: #10b981;
+  --flux-warning: #f59e0b;
+  --flux-error: #ef4444;
+  --flux-info: #3b82f6;
+
+  /* Overlay states */
+  --flux-overlay: rgba(11, 15, 25, 0.75);
+
+  /* Shadows & Elevation */
+  --flux-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
+  --flux-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -1px rgba(0, 0, 0, 0.5);
+  --flux-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.6), 0 4px 6px -2px rgba(0, 0, 0, 0.6);
+  --flux-shadow-glow-like: 0 0 12px rgba(16, 185, 129, 0.25);
+  --flux-shadow-glow-dislike: 0 0 12px rgba(244, 63, 94, 0.25);
+  --flux-shadow-glow-brand: 0 0 16px rgba(99, 102, 241, 0.3);
+
+
+  /* ==========================================================================
+     2. Typography Scale
+     ========================================================================== */
+  --flux-font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  
+  /* Font Sizes */
+  --flux-text-xs: 0.75rem;     /* 12px - Overlines, metadata, tiny labels */
+  --flux-text-sm: 0.875rem;    /* 14px - Body secondary, comments, small buttons */
+  --flux-text-base: 1rem;      /* 16px - Standard body, post captions */
+  --flux-text-lg: 1.125rem;    /* 18px - Sub-headings, interface section titles */
+  --flux-text-xl: 1.25rem;     /* 20px - Card titles, large section headers */
+  --flux-text-2xl: 1.5rem;     /* 24px - Section titles, modal headers */
+  --flux-text-3xl: 1.875rem;    /* 30px - Screen headers, metrics hero */
+  --flux-text-4xl: 2.25rem;     /* 36px - Auth screens hero titles */
+  
+  /* Font Weights */
+  --flux-weight-light: 300;
+  --flux-weight-normal: 400;
+  --flux-weight-medium: 500;
+  --flux-weight-semibold: 600;
+  --flux-weight-bold: 700;
+
+  /* Line Heights */
+  --flux-leading-tight: 1.25;
+  --flux-leading-normal: 1.5;
+  --flux-leading-relaxed: 1.625;
+
+
+  /* ==========================================================================
+     3. Spacing & Layout Scale (Tailwind Compatible)
+     ========================================================================== */
+  --flux-spacing-1: 0.25rem;   /* 4px */
+  --flux-spacing-2: 0.5rem;    /* 8px */
+  --flux-spacing-3: 0.75rem;   /* 12px */
+  --flux-spacing-4: 1rem;      /* 16px - Standard gap, padding */
+  --flux-spacing-5: 1.25rem;   /* 20px */
+  --flux-spacing-6: 1.5rem;    /* 24px - Section padding */
+  --flux-spacing-8: 2rem;      /* 32px */
+  --flux-spacing-10: 2.5rem;   /* 40px */
+  --flux-spacing-12: 3rem;     /* 48px */
+  --flux-spacing-16: 4rem;     /* 64px */
+
+
+  /* ==========================================================================
+     4. Border Radius (Geometry / Curves)
+     ========================================================================== */
+  --flux-radius-xs: 0.25rem;   /* 4px - Small buttons, tags */
+  --flux-radius-sm: 0.375rem;  /* 6px - Input fields, small cards */
+  --flux-radius-md: 0.5rem;    /* 8px - Buttons, dropdowns */
+  --flux-radius-lg: 0.75rem;   /* 12px - Inner card components */
+  --flux-radius-xl: 1rem;      /* 16px - Feed cards, profile banners, modal popups */
+  --flux-radius-2xl: 1.5rem;   /* 24px - Mobile app bottom sheets */
+  --flux-radius-full: 9999px;  /* Circle - Avatars, pill badges */
+
+
+  /* ==========================================================================
+     5. Transitions & Animation (Slick, Fluid Interactions)
+     ========================================================================== */
+  --flux-transition-fast: 120ms cubic-bezier(0.4, 0, 0.2, 1);
+  --flux-transition-normal: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --flux-transition-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+  --flux-transition-spring: 400ms cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Snappy bounce for likes/dislikes */
+}
+
+/* ==========================================================================
+   6. Light Theme Overrides (Optional / Future Ready)
+   ========================================================================== */
+.theme-light {
+  /* Layout Backgrounds & Surfaces */
+  --flux-bg-page: #f8fafc;               /* Slate 50 - Ultra light gray-blue */
+  --flux-bg-surface: #ffffff;            /* Pure white card backgrounds */
+  --flux-bg-surface-secondary: #f1f5f9;  /* Slate 100 - Inputs, background accent */
+  --flux-bg-surface-tertiary: #e2e8f0;   /* Slate 200 */
+
+  /* Borders & Dividers */
+  --flux-border-primary: #e2e8f0;        /* Slate 200 - Soft light grey lines */
+  --flux-border-secondary: #cbd5e1;      /* Slate 300 */
+  --flux-border-focus: #4f46e5;
+
+  /* Typography & Text Colors */
+  --flux-text-primary: #0f172a;          /* Slate 900 - Dark charcoal text */
+  --flux-text-secondary: #475569;        /* Slate 600 - Secondary readability */
+  --flux-text-muted: #94a3b8;            /* Slate 400 - Muted, timestamps, borders */
+  --flux-text-on-brand: #ffffff;
+
+  /* Overlay states */
+  --flux-overlay: rgba(248, 250, 252, 0.8);
+
+  /* Shadows & Elevation */
+  --flux-shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+  --flux-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.05);
+  --flux-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --flux-shadow-glow-like: 0 0 12px rgba(16, 185, 129, 0.15);
+  --flux-shadow-glow-dislike: 0 0 12px rgba(244, 63, 94, 0.15);
+  --flux-shadow-glow-brand: 0 0 16px rgba(99, 102, 241, 0.2);
+}
